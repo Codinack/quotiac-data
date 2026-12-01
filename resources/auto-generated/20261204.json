@@ -1,0 +1,108 @@
+{
+  "puzzle_type": "Film Quote",
+  "string_to_encrypt": "strange, isn't it? each man's life touches so many other lives. when he isn't around he leaves an awful hole, doesn't he?",
+  "hints": [
+    {
+      "letter": "n",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "u",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "o",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "i",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "s",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "h",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "c",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "e",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "m",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "f",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "t",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "l",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "a",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "d",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "g",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "r",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "v",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "y",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "w",
+      "type": "GiveALetterHint"
+    }
+  ],
+  "encryption_map": {
+    "i": "rose",
+    "f": "medkit",
+    "n": "document-lock",
+    "a": "heart-half",
+    "t": "accessibility",
+    "g": "flashlight",
+    "o": "nutrition",
+    "s": "menu",
+    "c": "repeat",
+    "r": "flask",
+    "e": "snow",
+    "y": "refresh",
+    "u": "hourglass",
+    "h": "document-text",
+    "w": "headset",
+    "d": "navigate",
+    "v": "eyedrop",
+    "l": "pin",
+    "m": "cloud"
+  },
+  "other_info": {
+    "Character Name": "Clarence",
+    "Source": "It's a Wonderful Life",
+    "Date": "1946"
+  }
+}
