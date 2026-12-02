@@ -1,5 +1,4 @@
 {
-    "20251201": "Direct Quote",
     "20251202": "Quote",
     "20251203": "Quote",
     "20251204": "Trivial Fact",
@@ -358,5 +357,6 @@
     "20261201": "Joke",
     "20261202": "Film Quote",
     "20261203": "Film Quote",
-    "20261204": "Film Quote"
+    "20261204": "Film Quote",
+    "20261205": "Trivial Fact"
 }
