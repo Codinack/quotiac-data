@@ -1,0 +1,103 @@
+{
+  "puzzle_type": "Novel Quote",
+  "string_to_encrypt": "do you wish me a good morning, or mean that it is a good morning whether i want it or not; or that you feel good this morning; or that it is a morning to be good on?",
+  "hints": [
+    {
+      "letter": "r",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "t",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "m",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "a",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "n",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "o",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "s",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "u",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "e",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "g",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "w",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "d",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "h",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "i",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "b",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "y",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "f",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "l",
+      "type": "GiveALetterHint"
+    }
+  ],
+  "encryption_map": {
+    "e": "grid",
+    "o": "crop",
+    "g": "heart",
+    "i": "at",
+    "f": "cloud-download",
+    "y": "camera",
+    "l": "cog",
+    "n": "shuffle",
+    "w": "copy",
+    "m": "videocam",
+    "u": "checkmark-done",
+    "b": "log-in",
+    "t": "football",
+    "r": "shield",
+    "s": "musical-notes",
+    "d": "cellular",
+    "h": "journal",
+    "a": "call"
+  },
+  "other_info": {
+    "Character Name": "Gandalf The Grey",
+    "Source": "The Hobbit",
+    "Date": "1937"
+  }
+}
