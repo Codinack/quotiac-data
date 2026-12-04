@@ -1,0 +1,100 @@
+{
+  "puzzle_type": "Riddle",
+  "string_to_encrypt": "i am an odd number. take away a letter and i become even. what number am i? 7.",
+  "hints": [
+    {
+      "letter": "r",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "n",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "a",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "e",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "t",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "b",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "d",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "i",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "m",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "o",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "v",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "k",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "c",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "l",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "u",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "w",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "h",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "y",
+      "type": "GiveALetterHint"
+    }
+  ],
+  "encryption_map": {
+    "b": "caret-down",
+    "m": "body",
+    "n": "business",
+    "k": "journal",
+    "v": "remove",
+    "y": "car",
+    "l": "notifications",
+    "r": "bicycle",
+    "w": "tv",
+    "t": "disc",
+    "a": "cash",
+    "o": "filter",
+    "c": "radio",
+    "h": "contract",
+    "i": "bus",
+    "d": "notifications-off",
+    "e": "hardware-chip",
+    "u": "beaker"
+  },
+  "question_answer": "I am an odd number. Take away a letter and I become even. What number am I? 7.",
+  "other_info": {}
+}
