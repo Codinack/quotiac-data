@@ -1,5 +1,4 @@
 {
-    "20251204": "Trivial Fact",
     "20251205": "Quote",
     "20251206": "Film Quote",
     "20251207": "Trivial Fact",
@@ -358,5 +357,6 @@
     "20261204": "Film Quote",
     "20261205": "Trivial Fact",
     "20261206": "Novel Quote",
-    "20261207": "Riddle"
+    "20261207": "Riddle",
+    "20261208": "Trivial Fact"
 }
