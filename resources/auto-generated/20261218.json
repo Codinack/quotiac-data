@@ -1,0 +1,109 @@
+{
+  "puzzle_type": "Trivial Fact",
+  "string_to_encrypt": "octopuses have three hearts, and two of them stop beating when they swim",
+  "hints": [
+    {
+      "letter": "h",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "e",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "m",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "r",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "t",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "p",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "c",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "u",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "b",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "o",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "d",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "y",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "a",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "w",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "f",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "s",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "n",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "g",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "i",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "v",
+      "type": "GiveALetterHint"
+    }
+  ],
+  "encryption_map": {
+    "v": "body",
+    "d": "at",
+    "w": "sunny",
+    "y": "contract",
+    "o": "chatbubble-ellipses",
+    "t": "code",
+    "f": "wine",
+    "c": "browsers",
+    "u": "chatbox-ellipses",
+    "g": "cash",
+    "n": "bicycle",
+    "h": "wallet",
+    "b": "boat",
+    "s": "caret-down",
+    "p": "pizza",
+    "a": "hand-left",
+    "e": "move",
+    "i": "chevron-back",
+    "m": "attach",
+    "r": "color-filter"
+  },
+  "other_info": {}
+}
