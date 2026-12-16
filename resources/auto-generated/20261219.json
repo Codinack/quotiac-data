@@ -1,0 +1,104 @@
+{
+  "puzzle_type": "General Quote",
+  "string_to_encrypt": "even a fish wouldn't get caught if he kept his mouth shut.",
+  "hints": [
+    {
+      "letter": "u",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "e",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "f",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "t",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "i",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "s",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "h",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "n",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "a",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "o",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "p",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "w",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "l",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "d",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "g",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "v",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "m",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "k",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "c",
+      "type": "GiveALetterHint"
+    }
+  ],
+  "encryption_map": {
+    "n": "happy",
+    "w": "caret-back",
+    "p": "cart",
+    "a": "dice",
+    "t": "refresh",
+    "l": "aperture",
+    "v": "checkmark-done",
+    "k": "star",
+    "f": "baseball",
+    "g": "easel",
+    "e": "mic-off",
+    "d": "crop",
+    "m": "musical-notes",
+    "i": "car",
+    "u": "call",
+    "h": "exit",
+    "s": "layers",
+    "c": "water",
+    "o": "cloud-offline"
+  },
+  "other_info": {}
+}
