@@ -1,0 +1,138 @@
+{
+  "puzzle_type": "Star Wars Movies",
+  "string_to_encrypt": "^the mandalorian and grogu^ ^solo^ ^a new hope^ ^the rise of skywalker^ ^the last jedi^ ^rogue one^ ^the phantom menace^ ^revenge of the sith^ ^attack of the clones^ ^return of the jedi^ ^the empire strikes back^ ^the force awakens^",
+  "hints": [
+    {
+      "letter": "t",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "h",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "d",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "e",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "g",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "o",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "p",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "n",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "r",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "c",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "m",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "a",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "s",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "f",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "w",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "u",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "j",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "l",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "i",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "k",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "v",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "y",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "b",
+      "type": "GiveALetterHint"
+    }
+  ],
+  "encryption_map": {
+    "v": "bicycle",
+    "u": "funnel",
+    "t": "hourglass",
+    "a": "bag-check",
+    "r": "chatbox-ellipses",
+    "m": "business",
+    "s": "flame",
+    "p": "construct",
+    "o": "ribbon",
+    "c": "cloud-offline",
+    "e": "create",
+    "g": "search",
+    "j": "options",
+    "k": "add",
+    "y": "chevron-up",
+    "h": "shapes",
+    "b": "checkmark-done",
+    "d": "sad",
+    "w": "hammer",
+    "n": "accessibility",
+    "i": "expand",
+    "l": "person",
+    "f": "musical-notes"
+  },
+  "elements": [
+    "The Mandalorian and Grogu",
+    "Solo",
+    "A New Hope",
+    "The Rise of Skywalker",
+    "The Last Jedi",
+    "Rogue One",
+    "The Phantom Menace",
+    "Revenge of the Sith",
+    "Attack of the Clones",
+    "Return of the Jedi",
+    "The Empire Strikes Back",
+    "The Force Awakens"
+  ],
+  "other_info": {}
+}
