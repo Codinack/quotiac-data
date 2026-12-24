@@ -1,0 +1,80 @@
+{
+  "puzzle_type": "Riddle",
+  "string_to_encrypt": "what has a head but no neck? a bottle.",
+  "hints": [
+    {
+      "letter": "a",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "c",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "o",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "n",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "t",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "d",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "h",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "e",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "w",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "u",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "b",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "s",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "k",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "l",
+      "type": "GiveALetterHint"
+    }
+  ],
+  "encryption_map": {
+    "u": "resize",
+    "s": "gift",
+    "l": "compass",
+    "o": "notifications",
+    "e": "at",
+    "n": "chatbubble-ellipses",
+    "a": "bug",
+    "k": "backspace",
+    "c": "download",
+    "b": "color-palette",
+    "t": "funnel",
+    "d": "cog",
+    "h": "chatbubbles",
+    "w": "cash"
+  },
+  "question_answer": "What has a head but no neck? A bottle.",
+  "other_info": {}
+}
