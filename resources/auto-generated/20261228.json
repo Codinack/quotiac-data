@@ -1,0 +1,84 @@
+{
+  "puzzle_type": "Joke",
+  "string_to_encrypt": "i changed my phone\u2019s name to titanic. it\u2019s syncing now.",
+  "hints": [
+    {
+      "letter": "e",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "d",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "m",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "o",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "w",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "n",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "y",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "c",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "s",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "i",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "g",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "t",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "a",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "h",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "p",
+      "type": "GiveALetterHint"
+    }
+  ],
+  "encryption_map": {
+    "c": "pin",
+    "o": "options",
+    "g": "paper-plane",
+    "d": "earth",
+    "t": "headset",
+    "y": "cash",
+    "n": "mail-open",
+    "e": "rocket",
+    "a": "reload",
+    "h": "hourglass",
+    "m": "umbrella",
+    "w": "book",
+    "s": "eyedrop",
+    "i": "square",
+    "p": "enter"
+  },
+  "other_info": {}
+}
