@@ -1,0 +1,114 @@
+{
+  "puzzle_type": "Trivial Fact",
+  "string_to_encrypt": "the only word in the english language with three sets of consecutive double letters is \u201cbookkeeper.\u201d",
+  "hints": [
+    {
+      "letter": "t",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "e",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "b",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "h",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "k",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "i",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "y",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "a",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "r",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "u",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "n",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "l",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "s",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "p",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "o",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "g",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "c",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "v",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "d",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "w",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "f",
+      "type": "GiveALetterHint"
+    }
+  ],
+  "encryption_map": {
+    "c": "move",
+    "w": "book",
+    "h": "archive",
+    "r": "basket",
+    "p": "paw",
+    "f": "eye-off",
+    "u": "chatbubble",
+    "y": "aperture",
+    "i": "battery-charging",
+    "s": "play-forward",
+    "e": "male",
+    "d": "cog",
+    "b": "analytics",
+    "l": "chatbox-ellipses",
+    "n": "card",
+    "k": "recording",
+    "t": "open",
+    "o": "caret-forward",
+    "g": "egg",
+    "v": "locate",
+    "a": "flashlight"
+  },
+  "other_info": {}
+}
