@@ -1,0 +1,132 @@
+{
+  "puzzle_type": "Dinosaurs in The Jurassic Park Trilogy",
+  "string_to_encrypt": "^velociraptor^ ^tyrannosaurus rex^ ^stegosaurus^ ^gallimimus^ ^spinosaurus^ ^compsognathus^ ^corythosaurus^ ^pachycephalosaurus^ ^ceratosaurus^ ^brachiosaurus^ ^ankylosaurus^ ^parasaurolophus^ ^mamenchisaurus^ ^dilophosaurus^ ^triceratops^ ^pteranodon^",
+  "hints": [
+    {
+      "letter": "u",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "p",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "s",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "c",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "l",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "n",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "o",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "m",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "a",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "r",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "h",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "d",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "e",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "i",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "g",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "t",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "x",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "k",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "b",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "y",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "v",
+      "type": "GiveALetterHint"
+    }
+  ],
+  "encryption_map": {
+    "n": "fast-food",
+    "c": "construct",
+    "e": "hand-left",
+    "i": "caret-back",
+    "a": "grid",
+    "d": "bookmark",
+    "k": "beaker",
+    "t": "male",
+    "u": "bed",
+    "o": "pin",
+    "p": "scale",
+    "m": "play-forward",
+    "r": "restaurant",
+    "y": "dice",
+    "b": "bag-remove",
+    "v": "document-text",
+    "x": "mail-open",
+    "h": "color-fill",
+    "l": "key",
+    "s": "sunny",
+    "g": "medical"
+  },
+  "elements": [
+    "Velociraptor",
+    "Tyrannosaurus rex",
+    "Stegosaurus",
+    "Gallimimus",
+    "Spinosaurus",
+    "Compsognathus",
+    "Corythosaurus",
+    "Pachycephalosaurus",
+    "Ceratosaurus",
+    "Brachiosaurus",
+    "Ankylosaurus",
+    "Parasaurolophus",
+    "Mamenchisaurus",
+    "Dilophosaurus",
+    "Triceratops",
+    "Pteranodon"
+  ],
+  "other_info": {}
+}
