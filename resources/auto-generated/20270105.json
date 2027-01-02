@@ -1,0 +1,108 @@
+{
+  "puzzle_type": "Horror Quote",
+  "string_to_encrypt": "blessed be our new founding fathers and america, a nation reborn. may god be with you all.",
+  "hints": [
+    {
+      "letter": "b",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "e",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "n",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "i",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "o",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "r",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "u",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "a",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "m",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "s",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "l",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "w",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "y",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "t",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "f",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "c",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "g",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "h",
+      "type": "GiveALetterHint"
+    },
+    {
+      "letter": "d",
+      "type": "GiveALetterHint"
+    }
+  ],
+  "encryption_map": {
+    "f": "flag",
+    "g": "document-lock",
+    "d": "bag-remove",
+    "y": "extension-puzzle",
+    "s": "square",
+    "i": "reload",
+    "u": "medal",
+    "n": "crop",
+    "m": "briefcase",
+    "c": "telescope",
+    "r": "cube",
+    "t": "eye",
+    "e": "chevron-up",
+    "a": "grid",
+    "w": "duplicate",
+    "o": "checkmark",
+    "h": "train",
+    "b": "eyedrop",
+    "l": "notifications-off"
+  },
+  "other_info": {
+    "Character Name": "Announcement",
+    "Source": "The Purge",
+    "Date": "2013"
+  }
+}
